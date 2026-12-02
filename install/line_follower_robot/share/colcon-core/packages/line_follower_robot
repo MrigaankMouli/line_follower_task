@@ -1,0 +1,1 @@
+cv_bridge:geometry_msgs:image_transport:joint_state_publisher:nav_msgs:python3-numpy:python3-opencv:rclpy:robot_state_publisher:ros_gz_bridge:ros_gz_sim:sensor_msgs:std_msgs:tf2_ros:xacro
